@@ -105,7 +105,9 @@ where
     C: Ciphersuite,
 {
     fn zeroize(&mut self) {
-        *self = Nonce::from_scalar(<<C::Group as Group>::Field>::zero());
+        // Go through the volatile write of `SerializableScalar`. An assignment
+        // of a zero `Nonce` to `*self` could be removed as a dead store.
+        self.0.zeroize();
     }
 }
 

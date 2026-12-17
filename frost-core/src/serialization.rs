@@ -7,7 +7,7 @@ use alloc::vec::Vec;
 use core::fmt::Formatter;
 #[cfg(feature = "serde")]
 use core::marker::PhantomData;
-use zeroize::Zeroize;
+use zeroize::DefaultIsZeroes;
 
 #[cfg(feature = "serde")]
 use crate::keys::PublicKeyPackage;
@@ -47,14 +47,17 @@ where
     }
 }
 
-impl<C> Zeroize for SerializableScalar<C>
+impl<C> Default for SerializableScalar<C>
 where
     C: Ciphersuite,
 {
-    fn zeroize(&mut self) {
-        self.0 = <<C::Group as Group>::Field as Field>::zero();
+    fn default() -> Self {
+        Self(<<C::Group as Group>::Field as Field>::zero())
     }
 }
+
+// Implements [`Zeroize`] by overwriting a value with the [`Default::default()`] value
+impl<C> DefaultIsZeroes for SerializableScalar<C> where C: Ciphersuite {}
 
 #[cfg(feature = "serde")]
 impl<C> serde::Serialize for SerializableScalar<C>
@@ -486,5 +489,21 @@ where
                 marker: PhantomData::<C>,
             },
         )
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use zeroize::DefaultIsZeroes;
+
+    use super::*;
+
+    /// `SerializableScalar` must be wiped with the volatile write that
+    /// `DefaultIsZeroes` provides. A hand-written `Zeroize` impl that assigns
+    /// zero can be optimized away as a dead store.
+    #[allow(dead_code)]
+    fn serializable_scalar_is_wiped_with_volatile_write<C: Ciphersuite>() {
+        fn assert_default_is_zeroes<T: DefaultIsZeroes>() {}
+        assert_default_is_zeroes::<SerializableScalar<C>>();
     }
 }
