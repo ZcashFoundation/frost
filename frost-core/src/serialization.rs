@@ -498,9 +498,9 @@ mod tests {
 
     use super::*;
 
-    /// `SerializableScalar`, and with it `Nonce`, must be wiped with the
-    /// volatile write that `DefaultIsZeroes` provides. A hand-written `Zeroize`
-    /// impl that assigns zero can be optimized away as a dead store.
+    /// `SerializableScalar` must be wiped with the volatile write that
+    /// `DefaultIsZeroes` provides. A hand-written `Zeroize` impl that assigns
+    /// zero can be optimized away as a dead store.
     #[allow(dead_code)]
     fn serializable_scalar_is_wiped_with_volatile_write<C: Ciphersuite>() {
         fn assert_default_is_zeroes<T: DefaultIsZeroes>() {}

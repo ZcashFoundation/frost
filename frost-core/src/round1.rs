@@ -105,6 +105,8 @@ where
     C: Ciphersuite,
 {
     fn zeroize(&mut self) {
+        // Go through the volatile write of `SerializableScalar`. An assignment
+        // of a zero `Nonce` to `*self` could be removed as a dead store.
         self.0.zeroize();
     }
 }
