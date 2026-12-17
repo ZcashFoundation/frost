@@ -105,7 +105,7 @@ where
     C: Ciphersuite,
 {
     fn zeroize(&mut self) {
-        *self = Nonce::from_scalar(<<C::Group as Group>::Field>::zero());
+        self.0.zeroize();
     }
 }
 
