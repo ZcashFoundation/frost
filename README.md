@@ -1,5 +1,12 @@
 # ZF FROST (Flexible Round-Optimised Schnorr Threshold signatures)
 
+> **Notice: these crates are in minimal maintenance.** FROST relies on elliptic curve
+> cryptography, which is not post quantum secure. The Zcash Foundation recommends against any new
+> deployment of FROST for Zcash, and asks anyone holding ZEC in a FROST multisig to move it out
+> now. If you use these crates outside Zcash, we strongly advise planning a move to a post quantum
+> scheme. We keep fixing security issues and bugs, and are not reviewing new features. Read
+> [the notice](https://zfnd.org/BLOG-POST-URL-TBC).
+
 [![CI](https://github.com/ZcashFoundation/frost/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/ZcashFoundation/frost/actions/workflows/main.yml)
 
 | Crate                           |                        | Crates.io                                                                                                           | Documentation                                                                                        |

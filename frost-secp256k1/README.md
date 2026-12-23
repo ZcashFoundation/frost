@@ -6,6 +6,11 @@ This crate is a re-export of the ciphersuite-generic
 secp256k1 curve. For more details, refer to [The ZF FROST
 Book](https://frost.zfnd.org/).
 
+> **Notice: this crate is in minimal maintenance.** FROST relies on elliptic curve cryptography,
+> which is not post quantum secure. The Zcash Foundation recommends against any new deployment of
+> FROST for Zcash, and strongly advises other users to plan a move to a post quantum scheme. Read
+> [the notice](https://zfnd.org/BLOG-POST-URL-TBC).
+
 *This crate is not compatible with Bitcoin BIP-340 (Taproot) signatures. Use [frost-secp256k1-tr](https://crates.io/crates/frost-secp256k1-tr) instead*
 
 ## Example: key generation with trusted dealer and FROST signing

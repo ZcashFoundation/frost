@@ -1,5 +1,8 @@
 # Contributing
 
+> **This project is in minimal maintenance.** Please read [the notice](https://zfnd.org/BLOG-POST-URL-TBC) before you
+> start work.
+
 * [Running and Debugging](#running-and-debugging)
 * [Bug Reports](#bug-reports)
 * [Pull Requests](#pull-requests)
@@ -18,16 +21,19 @@ Please [create an issue](https://github.com/ZcashFoundation/frost/issues/new) on
 ## Pull Requests
 [pull-requests]: #pull-requests
 
-PRs are welcome for small and large changes, but please don't make large PRs
-without coordinating with us via the [issue tracker](https://github.com/ZcashFoundation/frost/issues) or [Discord](https://discord.gg/muKwd2F83D). This helps
-increase development coordination and makes PRs easier to merge. Low-effort PRs, including but not limited to fixing typos and grammatical corrections, will generally be redone by us to dissuade metric farming.
+We review security fixes, bug fixes, and dependency updates. We are not reviewing new features,
+new ciphersuites, or refactors, and those PRs will be closed. If you are unsure which kind your
+change is, please ask first on the [issue tracker](https://github.com/ZcashFoundation/frost/issues)
+or [Discord](https://discord.gg/muKwd2F83D) and wait for a maintainer's reply. Low-effort PRs,
+including but not limited to fixing typos and grammatical corrections, will generally be redone by
+us to dissuade metric farming.
 
-Check out the [help wanted][hw] label if you're looking for a place to get started!
+To report a security issue, do not open a public issue. Report it privately through
+[GitHub security advisories](https://github.com/ZcashFoundation/frost/security/advisories/new).
 
 FROST follows the [conventional commits][conventional] standard for the commits
 merged to main. Since PRs are squashed before merging to main, the PR titles
 should follow the conventional commits standard so that the merged commits
 are conformant.
 
-[hw]: https://github.com/ZcashFoundation/frost/labels/E-help-wanted
 [conventional]: https://www.conventionalcommits.org/en/v1.0.0/#specification
