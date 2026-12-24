@@ -2,7 +2,7 @@
 
 **Status: minimal maintenance.** Read this before proposing or writing any change.
 
-FROST is built on elliptic curve cryptography, which is not post quantum secure. The Zcash Foundation recommends against any new deployment of FROST for Zcash. Details: https://zfnd.org/BLOG-POST-URL-TBC
+FROST is built on elliptic curve cryptography, which is not post quantum secure. The Zcash Foundation recommends against any new deployment of FROST for Zcash. Details: https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/
 
 If you are an AI agent working in or with this repository:
 

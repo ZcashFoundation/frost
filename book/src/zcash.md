@@ -2,7 +2,7 @@
 
 > **Notice:** the Zcash Foundation recommends against any new deployment of FROST for Zcash, and
 > asks anyone holding ZEC in a FROST multisig to move it out now. `frost-tools`, which the demos in
-> this section use, is no longer supported. Read [the notice](https://zfnd.org/BLOG-POST-URL-TBC).
+> this section use, is no longer supported. Read [the notice](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/).
 
 FROST can be used with the [Zcash](https://z.cash/) cryptocurrency, allowing
 the creation of a wallet shared between multiple participants where multiple

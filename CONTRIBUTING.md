@@ -1,6 +1,6 @@
 # Contributing
 
-> **This project is in minimal maintenance.** Please read [the notice](https://zfnd.org/BLOG-POST-URL-TBC) before you
+> **This project is in minimal maintenance.** Please read [the notice](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/) before you
 > start work.
 
 * [Running and Debugging](#running-and-debugging)
